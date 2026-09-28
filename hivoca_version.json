@@ -1,6 +1,6 @@
 {
-  "version": "0.3.7",
+  "version": "0.3.8",
   "url": "https://play.google.com/store/apps/details?id=com.hivoca.app",
-  "note": "단원이 없는 단어장이 A, B, C 로 잘못 나뉘던 것을 바로잡았습니다. 시험지 인쇄의 문항 간격과 답란 정렬도 다듬었습니다.",
+  "note": "다 외운 단원에 표시가 붙습니다. 시험지 인쇄의 문항 간격도 다시 맞췄습니다.",
   "force": false
 }
