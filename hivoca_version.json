@@ -1,6 +1,6 @@
 {
-  "version": "0.3.8",
+  "version": "0.3.9",
   "url": "https://play.google.com/store/apps/details?id=com.hivoca.app",
-  "note": "다 외운 단원에 표시가 붙습니다. 시험지 인쇄의 문항 간격도 다시 맞췄습니다.",
+  "note": "범위를 고를 때 단원마다 몇 개를 외웠는지 보이고, 다 외운 단원에는 표시가 붙습니다. 시험지 인쇄의 문항 간격과 두 단 폭도 다시 맞췄습니다.",
   "force": false
 }
